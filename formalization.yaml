@@ -1,0 +1,27 @@
+schema_version: "0.4"
+title: "Erdős–Mirsky Lower Bound on Consecutive Distinct Divisor-Function Values (Erdős Problem 945)"
+description: >
+  Lean 4 formalization by Gemini Neon of the Erdős–Mirsky (1952) lower bound
+  (Erdos945.erdos_945.variants.lower_bound from google-deepmind/formal-conjectures):
+  for F(x) denoting the maximum length k of a block of consecutive integers in (n, n+k] ⊆ [1, x]
+  on which the divisor function τ(m) = d(m) takes pairwise distinct values,
+  √(log x) / log log x = O(F(x)) as x → ∞.
+  Proved via an elementary Chebyshev prime lower bound (from central binomial coefficients),
+  Chinese Remainder Theorem congruence construction for prime powers p_j^{q_j - 1} || n + j + 1,
+  and an arithmetic-progression sieve eliminating spurious prime powers r^{q_j - 1} ≤ x.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/ErdosProblems/945.lean"
+  theorems:
+    - "Erdos945.erdos_945.variants.lower_bound"
+references:
+  - "P. Erdős and L. Mirsky, The distribution of values of the divisor function d(n), Proc. London Math. Soc. (3) 2 (1952), 257–271."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
